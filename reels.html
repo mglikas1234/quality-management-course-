@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels · Quality Management: Principles, Methods, Standards and Maturity</title>
+<meta name="description" content="Quality Management: Principles, Methods, Standards and Maturity by Michail Glykas: open course with chapters, presentations, reels, quizzes and certification.">
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="mark">QM</span><span>Quality Management: Principles, Methods, Standards and Maturity</span></a>
+  <nav class="topnav">
+    <a href="index.html#chapters">Chapters</a>
+    <a href="presentations.html">Presentations</a>
+    <a href="reels.html" class="on">Reels</a>
+    <a href="certification.html">Certification</a>
+    <a href="pages/about.html">About</a>
+  </nav>
+  <div class="acct" id="acct"></div>
+</header>
+<main class="content narrow wide"><div class="crumbs"><a href="index.html">Home</a> › Reels</div>
+<header class="ch-head"><div class="kicker">Short videos</div><h1>Reels: each Part in about a minute</h1><p class="lead dark">One vertical reel per Part, made for phones and for sharing. Watch the reel, read the chapters, practise with the chapter quizzes and review questions, then take the Part exam.</p></header>
+<div class="reel-grid"><article class="reel" id="part-1"><video src="reels/part-1.mp4" poster="reels/part-1.jpg" controls playsinline preload="none" data-reel="part-1"></video>
+<div class="rb"><div class="rpl">Part I · Chapters 1–2</div><h3>Foundations, Techniques and Tools</h3><p>What quality means, why poor quality is so expensive, and the tools from Pareto charts to FMEA, SPC and design of experiments that solve everyday quality problems.</p><div class="links"><a class="btn small" href="chapters/chapter-01.html">Read Part I</a><a class="btn small ghost" href="exams/part-1.html">Part I exam</a></div></div></article><article class="reel" id="part-2"><video src="reels/part-2.mp4" poster="reels/part-2.jpg" controls playsinline preload="none" data-reel="part-2"></video>
+<div class="rb"><div class="rpl">Part II · Chapters 3–5</div><h3>Methodologies, TQM and Standards</h3><p>Six Sigma, DMAIC and DMADV, Lean, 8D and RADAR; the philosophy of Total Quality Management; and the ISO standards, sector schemes and excellence models that codify good practice.</p><div class="links"><a class="btn small" href="chapters/chapter-03.html">Read Part II</a><a class="btn small ghost" href="exams/part-2.html">Part II exam</a></div></div></article><article class="reel" id="part-3"><video src="reels/part-3.mp4" poster="reels/part-3.jpg" controls playsinline preload="none" data-reel="part-3"></video>
+<div class="rb"><div class="rpl">Part III · Chapters 6–8</div><h3>Maturity, AI and Digital Quality</h3><p>Maturity models and the Glykas Quality Compass; machine learning, computer vision and generative AI in quality; and agentic, robotic and real-time quality management.</p><div class="links"><a class="btn small" href="chapters/chapter-06.html">Read Part III</a><a class="btn small ghost" href="exams/part-3.html">Part III exam</a></div></div></article><article class="reel" id="part-4"><video src="reels/part-4.mp4" poster="reels/part-4.jpg" controls playsinline preload="none" data-reel="part-4"></video>
+<div class="rb"><div class="rpl">Part IV · Chapters 9–12</div><h3>Lean, Economics, Services and Integrative Cases</h3><p>Lean enterprise, quality economics and effort-based costing, quality in services and the public sector, and four long cases that bring the whole book together.</p><div class="links"><a class="btn small" href="chapters/chapter-09.html">Read Part IV</a><a class="btn small ghost" href="exams/part-4.html">Part IV exam</a></div></div></article><article class="reel" id="part-5"><video src="reels/part-5.mp4" poster="reels/part-5.jpg" controls playsinline preload="none" data-reel="part-5"></video>
+<div class="rb"><div class="rpl">Part V · Chapters 13–15</div><h3>Sustainability, Integration and Connected Quality Systems</h3><p>Sustainability and green quality, culture, ethics and risk; integrated management systems with unified audit programmes; and cloud-based, connected quality management systems.</p><div class="links"><a class="btn small" href="chapters/chapter-13.html">Read Part V</a><a class="btn small ghost" href="exams/part-5.html">Part V exam</a></div></div></article></div>
+</main>
+<footer class="foot"><p>© 2026 Michail Glykas. Course material for educational use. Produced in Athens, Greece.</p></footer>
+<script src="assets/config.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/site.js"></script>
+<script>
+document.querySelectorAll('video[data-reel]').forEach(function (v) {
+  v.addEventListener('play', function () { if (window.Course) Course.log('reel_play', v.dataset.reel); });
+  v.addEventListener('ended', function () { if (window.Course) Course.log('reel_complete', v.dataset.reel); });
+});
+</script>
+</body>
+</html>
